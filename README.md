@@ -126,10 +126,10 @@ add_action('init', function () {
 
 ```bash
 VERSION="v1.2.0"
-sudo curl -fsSL "https://raw.githubusercontent.com/YOUR_USER/WandTech-Monitor/${VERSION}/wandtech-monitor.sh" -o /usr/local/bin/wandtech-monitor.sh
-sudo curl -fsSL "https://raw.githubusercontent.com/YOUR_USER/WandTech-Monitor/${VERSION}/wandtech-monitor.env.example" -o /etc/wandtech-monitor.env
-sudo curl -fsSL "https://raw.githubusercontent.com/YOUR_USER/WandTech-Monitor/${VERSION}/systemd/wandtech-monitor.service" -o /etc/systemd/system/wandtech-monitor.service
-sudo curl -fsSL "https://raw.githubusercontent.com/YOUR_USER/WandTech-Monitor/${VERSION}/systemd/wandtech-monitor.timer" -o /etc/systemd/system/wandtech-monitor.timer
+sudo curl -fsSL "https://raw.githubusercontent.com/HamxaBoustani/WandTech-Monitor/${VERSION}/wandtech-monitor.sh" -o /usr/local/bin/wandtech-monitor.sh
+sudo curl -fsSL "https://raw.githubusercontent.com/HamxaBoustani/WandTech-Monitor/${VERSION}/wandtech-monitor.env.example" -o /etc/wandtech-monitor.env
+sudo curl -fsSL "https://raw.githubusercontent.com/HamxaBoustani/WandTech-Monitor/${VERSION}/systemd/wandtech-monitor.service" -o /etc/systemd/system/wandtech-monitor.service
+sudo curl -fsSL "https://raw.githubusercontent.com/HamxaBoustani/WandTech-Monitor/${VERSION}/systemd/wandtech-monitor.timer" -o /etc/systemd/system/wandtech-monitor.timer
 
 sudo less /usr/local/bin/wandtech-monitor.sh
 sudo chown root:root /usr/local/bin/wandtech-monitor.sh /etc/wandtech-monitor.env

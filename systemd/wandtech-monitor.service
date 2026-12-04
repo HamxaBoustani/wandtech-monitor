@@ -1,0 +1,12 @@
+[Unit]
+Description=WandTech Monitor Health & Resource Check (v1.2.0)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+TimeoutStartSec=120
+PrivateTmp=yes
+NoNewPrivileges=yes
+EnvironmentFile=/etc/wandtech-monitor.env
+ExecStart=/usr/local/bin/wandtech-monitor.sh
